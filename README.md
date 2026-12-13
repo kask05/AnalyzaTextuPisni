@@ -1,1 +1,1 @@
-# Anal-za-text-p-sn-
+# Analyza textů písni
