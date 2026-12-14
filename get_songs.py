@@ -89,7 +89,7 @@ def get_random_song():
     offset = random.randint(0, 1000) 
     
     try:
-        results = sp.search(q=q, type='track', limit=10, offset=offset, market='UK')
+        results = sp.search(q=q, type='track', limit=10, offset=offset, market='GB')
         tracks = results.get('tracks', {}).get('items', [])
         if not tracks:
             return None
